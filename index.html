@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sunshine T Academy — Networking Course, Lectures 13 and 14">
+<title>Sunshine T Academy | Networking — Lectures 13 & 14</title>
+<style>
+:root{--navy:#101b35;--blue:#2563eb;--cyan:#22d3ee;--gold:#fbbf24;--ink:#172033;--muted:#64748b;--paper:#f4f7fb;--white:#fff;--line:#dce5f0;--green:#0f9f78}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.85}
+a{color:inherit}.hero{background:radial-gradient(circle at 15% 15%,#2455a7 0,transparent 32%),linear-gradient(130deg,#0b1429,#142b52 65%,#123b5b);color:#fff;padding:48px 20px 42px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:330px;height:330px;border:1px solid #ffffff22;border-radius:50%;left:-100px;bottom:-220px;box-shadow:0 0 0 35px #ffffff09,0 0 0 70px #ffffff06}
+.wrap{width:min(1080px,calc(100% - 32px));margin:auto}.brand{display:flex;align-items:center;gap:12px;margin-bottom:25px}.logo{width:48px;height:48px;border-radius:15px;background:linear-gradient(135deg,var(--gold),#ff8b3d);display:grid;place-items:center;color:#172033;font-weight:900;font-size:25px;box-shadow:0 8px 24px #0003}.brand small{display:block;color:#c9d9f4;letter-spacing:1px}.hero h1{font-size:clamp(28px,5vw,48px);line-height:1.25;margin:8px 0}.hero p{color:#d7e5fb;max-width:760px;margin:12px 0 0}.tag{display:inline-block;background:#ffffff17;border:1px solid #ffffff30;padding:5px 12px;border-radius:30px;font-size:13px;color:#eaf5ff}
+nav{position:sticky;top:0;z-index:5;background:#fffF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}nav .wrap{display:flex;gap:10px;overflow:auto;padding:10px 0}nav a{text-decoration:none;white-space:nowrap;padding:8px 14px;border-radius:9px;color:#334155;font-size:14px}nav a:hover{background:#eaf2ff;color:var(--blue)}
+main{padding:28px 0 60px}.intro{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:24px;box-shadow:0 8px 28px #19345b08}.intro h2{margin:0 0 8px;font-size:21px}.intro p{margin:0;color:var(--muted)}
+.lesson{background:#fff;border:1px solid var(--line);border-radius:22px;margin:24px 0;overflow:hidden;box-shadow:0 12px 35px #19345b0a}.lesson-head{padding:26px;background:linear-gradient(110deg,#eaf2ff,#f6fbff);border-bottom:1px solid var(--line)}.lesson-head .num{font-size:13px;color:var(--blue);font-weight:bold}.lesson-head h2{font-size:clamp(23px,4vw,34px);margin:5px 0;color:var(--navy);direction:ltr;text-align:right}.lesson-head p{margin:0;color:#53657d}.content{padding:24px}.content h3{font-size:20px;color:var(--navy);margin:26px 0 10px}.content h3:first-child{margin-top:0}.content p{margin:8px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13px;margin:14px 0}.tile{background:#f7faff;border:1px solid #e2ebf7;border-radius:14px;padding:15px}.tile b{display:block;color:#17418b;margin-bottom:4px}.ltr{direction:ltr;unicode-bidi:embed;display:inline-block;font-family:Arial,sans-serif}.callout{border-right:4px solid var(--cyan);background:#effbff;padding:14px 16px;border-radius:10px;margin:16px 0}.warning{border-right-color:var(--gold);background:#fff9e8}.success{border-right-color:var(--green);background:#effbf6}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}th,td{border:1px solid var(--line);padding:11px;text-align:right;vertical-align:top}th{background:#eef4fc;color:#18345f}
+.flow{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin:18px 0}.flow span{background:#10284d;color:#fff;padding:10px 14px;border-radius:10px;direction:ltr}.flow i{color:var(--blue);font-style:normal;font-weight:bold}
+.code{direction:ltr;text-align:left;background:#0d172b;color:#d7e7ff;padding:16px;border-radius:12px;overflow:auto;font:14px/1.8 Consolas,monospace;white-space:pre}
+.quiz{background:#f8faff;border:1px solid var(--line);padding:18px;border-radius:14px;margin:14px 0}.quiz ol{padding-right:22px}.answer{color:var(--green);font-size:13px}
+.footer{background:#101b35;color:#d8e4f6;text-align:center;padding:28px 16px}.footer b{color:#fff}.muted{color:var(--muted)}.pill{display:inline-block;background:#eaf2ff;color:#17418b;border-radius:30px;padding:3px 10px;font-size:12px;margin:3px}
+@media(max-width:600px){.hero{padding-top:30px}.content{padding:17px}.lesson-head{padding:20px}table{font-size:12px}th,td{padding:8px}}
+@media print{nav{position:static}.hero{print-color-adjust:exact}.lesson{break-inside:avoid;box-shadow:none}.wrap{width:100%}body{background:white}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="wrap">
+  <div class="brand"><div class="logo">S</div><div><strong>Sunshine T Academy</strong><small>بنحوّل الحلم لكود</small></div></div>
+  <span class="tag">NETWORKING TRACK · COURSE MATERIAL</span>
+  <h1>منهج الشبكات<br>المحاضرتان 13 و14</h1>
+  <p>محتوى تعليمي منظم يشرح أساسيات اتصال الويب وحماية البيانات أثناء انتقالها، ثم يشرح ترجمة عناوين الشبكة ودورها في الاتصال بالإنترنت.</p>
+ </div>
+</header>
+<nav><div class="wrap">
+ <a href="#overview">نظرة عامة</a><a href="#lecture13">المحاضرة 13 · HTTP/HTTPS/TLS</a><a href="#lecture14">المحاضرة 14 · NAT/PAT</a><a href="#review">مراجعة وتقييم</a>
+</div></nav>
+<main class="wrap">
+<section class="intro" id="overview">
+ <h2>ماذا سندرس؟</h2>
+ <p>المحتوى التالي مبني على وصف المحاضرتين في الخطة التفصيلية للكورس. أُضيفت أمثلة تعليمية لتوضيح المفاهيم، مع الحفاظ على موضوع كل محاضرة وعدم استبداله.</p>
+ <div class="grid">
+  <div class="tile"><b>المحاضرة 13</b><span class="ltr">HTTP, HTTPS & TLS</span><br>أساسيات اتصال الويب، التشفير أثناء النقل، والشهادات الرقمية.</div>
+  <div class="tile"><b>المحاضرة 14</b><span class="ltr">NAT & PAT</span><br>ترجمة العناوين، ودورها في الاتصال بالإنترنت.</div>
+ </div>
+ <div class="callout"><b>المتطلبات السابقة:</b> يُفضّل أن يكون الطالب قد درس TCP وUDP والمنافذ في المحاضرة 12، بالإضافة إلى أساسيات IPv4 وDefault Gateway.</div>
+</section>
+
+<section class="lesson" id="lecture13">
+ <div class="lesson-head"><div class="num">LECTURE 13 · المحاضرة الثالثة عشرة</div><h2>HTTP, HTTPS & TLS</h2><p>فهم اتصال المتصفح بخادم الويب، والفرق بين الاتصال العادي والاتصال المحمي.</p></div>
+ <div class="content">
+  <h3>1. أهداف المحاضرة</h3>
+  <ul><li>شرح فكرة عمل بروتوكول <span class="ltr">HTTP</span> ودور العميل والخادم.</li><li>تمييز <span class="ltr">HTTPS</span> عن <span class="ltr">HTTP</span>.</li><li>فهم دور <span class="ltr">TLS</span> في حماية البيانات أثناء انتقالها.</li><li>التعرف على الشهادات الرقمية ولماذا يحتاجها الموقع.</li></ul>
+  <h3>2. ما هو HTTP؟</h3>
+  <p><span class="ltr">HTTP (Hypertext Transfer Protocol)</span> هو بروتوكول يُستخدم لتبادل الطلبات والاستجابات بين تطبيق العميل، مثل متصفح الويب، وخادم الويب. عندما تفتح صفحة، يرسل المتصفح طلبًا، ثم يرد الخادم بمحتوى أو نتيجة الطلب.</p>
+  <div class="flow"><span>Browser / Client</span><i>→ Request →</i><span>Web Server</span><i>→ Response →</i><span>Browser</span></div>
+  <div class="grid">
+   <div class="tile"><b>Request</b>الطلب الذي يرسله العميل إلى الخادم، وقد يتضمن طريقة الطلب والمسار والرؤوس والبيانات.</div>
+   <div class="tile"><b>Response</b>استجابة الخادم، وتتضمن رمز حالة ورؤوسًا ومحتوى عند الحاجة.</div>
+   <div class="tile"><b>URL</b>عنوان المورد الذي يريد العميل الوصول إليه، مثل صفحة أو صورة أو ملف.</div>
+  </div>
+  <h3>3. أمثلة على طرق HTTP</h3>
+  <table><thead><tr><th>Method</th><th>الفكرة الأساسية</th><th>مثال مبسط</th></tr></thead><tbody>
+   <tr><td class="ltr">GET</td><td>طلب قراءة أو جلب مورد.</td><td>فتح صفحة المقالات.</td></tr>
+   <tr><td class="ltr">POST</td><td>إرسال بيانات إلى الخادم لمعالجتها.</td><td>إرسال نموذج تسجيل.</td></tr>
+   <tr><td class="ltr">PUT</td><td>إنشاء أو استبدال تمثيل مورد وفق واجهة الخادم.</td><td>تحديث بيانات مورد.</td></tr>
+   <tr><td class="ltr">DELETE</td><td>طلب حذف مورد.</td><td>حذف عنصر من نظام.</td></tr>
+  </tbody></table>
+  <h3>4. رموز حالة HTTP</h3>
+  <table><thead><tr><th>الفئة</th><th>المعنى</th><th>مثال</th></tr></thead><tbody>
+   <tr><td class="ltr">2xx</td><td>نجاح الطلب.</td><td><span class="ltr">200 OK</span></td></tr>
+   <tr><td class="ltr">3xx</td><td>إعادة توجيه.</td><td><span class="ltr">301 Moved Permanently</span></td></tr>
+   <tr><td class="ltr">4xx</td><td>مشكلة مرتبطة بالطلب أو صلاحية العميل.</td><td><span class="ltr">404 Not Found</span></td></tr>
+   <tr><td class="ltr">5xx</td><td>مشكلة أثناء معالجة الخادم للطلب.</td><td><span class="ltr">500 Internal Server Error</span></td></tr>
+  </tbody></table>
+  <h3>5. ما الفرق بين HTTP وHTTPS؟</h3>
+  <p><span class="ltr">HTTPS</span> هو استخدام HTTP عبر اتصال محمي ببروتوكول <span class="ltr">TLS</span>. الهدف هو حماية البيانات المتبادلة بين العميل والخادم، وليس مجرد تغيير شكل عنوان الموقع.</p>
+  <table><thead><tr><th>HTTP</th><th>HTTPS</th></tr></thead><tbody>
+   <tr><td>لا يوفر HTTP وحده تشفيرًا للاتصال.</td><td>يحمي الاتصال باستخدام TLS.</td></tr>
+   <tr><td>لا يثبت هوية الخادم عبر شهادة TLS.</td><td>يستخدم شهادة رقمية للتحقق من هوية الموقع وفق آلية الثقة.</td></tr>
+   <tr><td>لا يوفّر بذاته حماية TLS لسلامة البيانات أثناء النقل.</td><td>يوفر السرية وسلامة البيانات ومصادقة الخادم ضمن اتصال TLS الصحيح.</td></tr>
+  </tbody></table>
+  <div class="callout warning"><b>معلومة مهمة:</b> ظهور HTTPS لا يعني أن الموقع نفسه موثوق أو أن محتواه آمن بالضرورة. هو يعني أن الاتصال بين المتصفح والخادم محمي وفق TLS وأن الشهادة اجتازت تحقق المتصفح.</div>
+  <h3>6. ما هو TLS؟</h3>
+  <p><span class="ltr">TLS (Transport Layer Security)</span> بروتوكول أمان يحمي البيانات أثناء انتقالها عبر الشبكة. يوفر ثلاث خصائص أساسية:</p>
+  <div class="grid">
+   <div class="tile"><b>Confidentiality — السرية</b>تقليل قدرة الأطراف غير المصرح لها على قراءة البيانات المنقولة.</div>
+   <div class="tile"><b>Integrity — سلامة البيانات</b>اكتشاف التعديل غير المصرح به على البيانات أثناء النقل.</div>
+   <div class="tile"><b>Authentication — التحقق من الهوية</b>يساعد العميل على التأكد من هوية الخادم من خلال الشهادة الرقمية.</div>
+  </div>
+  <h3>7. فكرة مبسطة عن TLS Handshake</h3>
+  <p>قبل تبادل بيانات التطبيق المحمية، ينفذ العميل والخادم خطوات تفاوض لإنشاء اتصال آمن. تختلف التفاصيل حسب إصدار TLS وإعداداته، لكن الصورة التعليمية العامة كالتالي:</p>
+  <div class="flow"><span>Client Hello</span><i>→</i><span>Server Hello + Certificate</span><i>→</i><span>Key Establishment</span><i>→</i><span>Secure Data</span></div>
+  <ol><li>يبدأ العميل الاتصال ويعرض إمكانيات التشفير والإصدارات المدعومة.</li><li>يرد الخادم باختيارات الاتصال ويرسل شهادته عند الحاجة.</li><li>يتحقق العميل من الشهادة واسم النطاق وسلسلة الثقة وفترة الصلاحية.</li><li>يتفق الطرفان على مفاتيح جلسة تُستخدم لحماية البيانات.</li><li>يبدأ تبادل بيانات التطبيق داخل الاتصال المحمي.</li></ol>
+  <h3>8. الشهادات الرقمية Digital Certificates</h3>
+  <p>الشهادة الرقمية ملف إلكتروني يربط هوية أو اسم نطاق بمفتاح عام، وتوقّعها جهة إصدار شهادات <span class="ltr">CA (Certificate Authority)</span> أو تُوثق بطريقة مناسبة لبيئة الاستخدام.</p>
+  <table><thead><tr><th>العنصر</th><th>وظيفته</th></tr></thead><tbody>
+   <tr><td>Domain Name</td><td>اسم النطاق الذي تنطبق عليه الشهادة.</td></tr>
+   <tr><td>Public Key</td><td>المفتاح العام المرتبط بهوية الموقع.</td></tr>
+   <tr><td>Issuer / CA</td><td>الجهة التي أصدرت الشهادة أو وقّعتها.</td></tr>
+   <tr><td>Validity</td><td>الفترة الزمنية التي تكون الشهادة صالحة خلالها.</td></tr>
+   <tr><td>Digital Signature</td><td>توقيع يساعد المتصفح على التحقق من سلامة الشهادة ومصدرها.</td></tr>
+  </tbody></table>
+  <h3>9. مثال تطبيقي للفهم</h3>
+  <p>عندما يكتب المستخدم عنوان موقع يبدأ بـ <span class="ltr">https://</span>، ينشئ المتصفح اتصالًا مع الخادم. يتفاوض الطرفان على TLS، ويتحقق المتصفح من شهادة الموقع، ثم يرسل طلب HTTP داخل الاتصال المحمي. تعود الاستجابة داخل الاتصال نفسه.</p>
+  <div class="callout success"><b>الخلاصة:</b> HTTP يحدد طريقة تبادل الطلبات والاستجابات، وTLS يحمي قناة الاتصال، وHTTPS هو HTTP عبر اتصال TLS.</div>
+  <h3>10. نشاط عملي آمن</h3>
+  <ol><li>افتح موقعًا تعليميًا معروفًا باستخدام المتصفح.</li><li>لاحظ وجود <span class="ltr">https://</span> في شريط العنوان.</li><li>افتح معلومات الاتصال أو الشهادة من واجهة المتصفح.</li><li>تعرف على اسم النطاق والجهة المصدرة وفترة الصلاحية.</li><li>من أدوات المطور في المتصفح، افتح تبويب Network ولاحظ الطلبات ورموز الحالة، دون إدخال بيانات شخصية.</li></ol>
+  <h3>11. أسئلة مراجعة</h3>
+  <div class="quiz"><ol><li>ما الفرق بين HTTP وHTTPS؟</li><li>ما الوظيفة الأساسية لبروتوكول TLS؟</li><li>اذكر الخصائص الأمنية الثلاث التي يوفرها TLS.</li><li>ما المقصود بالشهادة الرقمية؟</li><li>ماذا يعني رمز الحالة 404؟</li><li>هل وجود HTTPS يضمن أن محتوى الموقع موثوق؟ ولماذا؟</li></ol></div>
+ </div>
+</section>
+
+<section class="lesson" id="lecture14">
+ <div class="lesson-head"><div class="num">LECTURE 14 · المحاضرة الرابعة عشرة</div><h2>NAT & PAT</h2><p>كيف تتعامل الشبكة المحلية مع عناوين IP عند الاتصال بشبكات خارجية والإنترنت.</p></div>
+ <div class="content">
+  <h3>1. أهداف المحاضرة</h3>
+  <ul><li>شرح مفهوم <span class="ltr">NAT</span> وأسباب استخدامه.</li><li>التعرف على الفرق بين العنوان الداخلي والخارجي في سياق الترجمة.</li><li>فهم <span class="ltr">PAT</span> وعلاقته بالمنافذ.</li><li>تتبع مثال مبسط لاتصال أجهزة شبكة محلية بالإنترنت.</li></ul>
+  <h3>2. لماذا نحتاج إلى NAT؟</h3>
+  <p>تستخدم الشبكات عناوين IP لتحديد الأجهزة والواجهات. في كثير من شبكات المؤسسات والمنازل، تستخدم الأجهزة عناوين IPv4 خاصة داخل الشبكة المحلية. عند الاتصال بالإنترنت، قد يقوم جهاز توجيه أو جدار ناري بترجمة هذه العناوين إلى عنوان أو عناوين مناسبة للاتصال الخارجي.</p>
+  <div class="callout"><b>الفكرة الأساسية:</b> NAT اختصار لـ <span class="ltr">Network Address Translation</span>، أي ترجمة عناوين الشبكة. يقوم جهاز الشبكة بتعديل معلومات عناوين IP في الحزم وفق قواعد الترجمة المحددة.</div>
+  <h3>3. Private IP وPublic IP</h3>
+  <p>عناوين IPv4 الخاصة مخصصة للاستخدام داخل الشبكات الخاصة ولا تُوجّه مباشرة عبر الإنترنت العام. أما العناوين العامة فتُستخدم للتوجيه على الإنترنت وفق تخصيصات وعناوين مزودي الخدمة.</p>
+  <table><thead><tr><th>النطاق الخاص</th><th>حجم الشبكة</th><th>مثال</th></tr></thead><tbody>
+   <tr><td class="ltr">10.0.0.0/8</td><td>نطاق كبير</td><td class="ltr">10.10.1.20</td></tr>
+   <tr><td class="ltr">172.16.0.0/12</td><td>نطاق متوسط</td><td class="ltr">172.16.5.10</td></tr>
+   <tr><td class="ltr">192.168.0.0/16</td><td>نطاق شائع في المنازل والشبكات الصغيرة</td><td class="ltr">192.168.1.25</td></tr>
+  </tbody></table>
+  <p class="muted">هذه هي نطاقات IPv4 الخاصة المحددة في RFC 1918. وجود عنوان خاص داخل الشبكة لا يعني أن الجهاز لا يستطيع الوصول للإنترنت؛ غالبًا يمر الاتصال عبر بوابة تنفذ NAT أو آلية مناسبة أخرى.</p>
+  <h3>4. ما هو NAT؟</h3>
+  <p>عند خروج حزمة من جهاز داخل الشبكة، يمكن لجهاز NAT استبدال عنوان المصدر الخاص بعنوان آخر مستخدم للاتصال الخارجي، مع الاحتفاظ بمعلومات تسمح بترجمة الردود العائدة إلى الجهاز الداخلي الصحيح.</p>
+  <div class="flow"><span>PC · Private IP</span><i>→</i><span>Router / NAT</span><i>→</i><span>Internet</span></div>
+  <p>مثال توضيحي: جهاز داخل الشبكة عنوانه <span class="ltr">192.168.1.10</span> يتصل بخادم خارجي. قد يترجم الراوتر عنوان المصدر إلى عنوانه العام، ثم يعيد توجيه الرد إلى الجهاز الداخلي المناسب.</p>
+  <h3>5. أنواع NAT الأساسية</h3>
+  <div class="grid">
+   <div class="tile"><b>Static NAT</b>ربط ثابت بين عنوان داخلي وعنوان خارجي. يُستخدم عندما نحتاج إلى علاقة ثابتة بين العنوانين.</div>
+   <div class="tile"><b>Dynamic NAT</b>اختيار عنوان خارجي من مجموعة عناوين متاحة وفق قواعد الترجمة.</div>
+   <div class="tile"><b>PAT / NAT Overload</b>مشاركة عنوان IPv4 خارجي واحد أو عدد محدود من العناوين بين اتصالات متعددة باستخدام أرقام المنافذ للتمييز بينها.</div>
+  </div>
+  <h3>6. ما هو PAT؟</h3>
+  <p><span class="ltr">PAT (Port Address Translation)</span> نوع من الترجمة يسمح لعدة أجهزة داخلية باستخدام عنوان عام واحد غالبًا، مع تخصيص أرقام منافذ مختلفة للاتصالات حتى يمكن تمييز الجلسات وإرجاع الرد إلى الجهاز الصحيح.</p>
+  <table><thead><tr><th>الجهاز الداخلي</th><th>عنوان/منفذ المصدر الداخلي</th><th>مثال بعد PAT</th></tr></thead><tbody>
+   <tr><td>PC 1</td><td class="ltr">192.168.1.10:51000</td><td class="ltr">203.0.113.5:40001</td></tr>
+   <tr><td>PC 2</td><td class="ltr">192.168.1.11:51000</td><td class="ltr">203.0.113.5:40002</td></tr>
+   <tr><td>PC 3</td><td class="ltr">192.168.1.12:52000</td><td class="ltr">203.0.113.5:40003</td></tr>
+  </tbody></table>
+  <p class="muted">العنوان 203.0.113.5 من نطاق توثيقي مخصص للأمثلة، وليس عنوانًا عامًا حقيقيًا للاستخدام.</p>
+  <div class="callout warning"><b>انتبه:</b> PAT لا يعني أن كل جهاز يحصل على Public IP مستقل. غالبًا تشترك الأجهزة في عنوان عام واحد، بينما تميز أرقام المنافذ الاتصالات المختلفة.</div>
+  <h3>7. مقارنة NAT وPAT</h3>
+  <table><thead><tr><th>وجه المقارنة</th><th>NAT (بالمعنى العام)</th><th>PAT</th></tr></thead><tbody>
+   <tr><td>ما الذي تتم ترجمته؟</td><td>عناوين IP.</td><td>عنوان IP وأرقام المنافذ عند الحاجة.</td></tr>
+   <tr><td>مشاركة عنوان عام واحد</td><td>ليست شرطًا في كل أشكال NAT.</td><td>ميزة شائعة وأساسية في PAT.</td></tr>
+   <tr><td>تمييز الاتصالات</td><td>وفق نوع الترجمة وحالة الجلسة.</td><td>باستخدام أرقام المنافذ مع معلومات العناوين.</td></tr>
+  </tbody></table>
+  <h3>8. تتبع اتصال من جهاز محلي إلى الإنترنت</h3>
+  <ol><li>يرسل الجهاز طلبًا إلى وجهة خارج الشبكة، ويكون عنوان المصدر هو عنوانه الخاص.</li><li>يستقبل الراوتر الحزمة على الواجهة الداخلية.</li><li>تطبق قاعدة NAT أو PAT المناسبة على الحزمة.</li><li>يخرج الاتصال نحو مزود الخدمة والوجهة الخارجية.</li><li>تصل الاستجابة إلى الراوتر، فيستخدم معلومات الترجمة لإعادة توجيهها إلى الجهاز الداخلي الصحيح.</li></ol>
+  <div class="flow"><span>LAN Device</span><i>→</i><span>Translation Table</span><i>→</i><span>WAN / Internet</span><i>→</i><span>Reply mapped back</span></div>
+  <h3>9. مثال توضيحي على جدول ترجمة</h3>
+  <p>قد يحتفظ جهاز الترجمة بجدول يربط الاتصال الخارجي بالاتصال الداخلي. المثال التالي للتوضيح فقط:</p>
+  <div class="code">Inside Local        Inside Global
+192.168.1.10:51000  203.0.113.5:40001
+192.168.1.11:51000  203.0.113.5:40002
+192.168.1.12:52000  203.0.113.5:40003</div>
+  <h3>10. نشاط عملي داخل المعمل</h3>
+  <p>باستخدام محاكي الشبكات المتاح في المعمل، يمكن للمدرس بناء شبكة صغيرة تحتوي على جهازين داخليين وراوتر وشبكة خارجية افتراضية. يلاحظ الطالب عناوين الأجهزة، ثم يتابع فكرة ترجمة الاتصالات وجدول NAT/PAT في المحاكي.</p>
+  <ul><li>تحديد عناوين الأجهزة الداخلية والبوابة الافتراضية.</li><li>التأكد من إمكانية الوصول إلى واجهة الراوتر.</li><li>ملاحظة عنوان المصدر قبل الترجمة وبعدها في بيئة المحاكاة.</li><li>مقارنة عدد الأجهزة الداخلية بعدد العناوين الخارجية المستخدمة.</li></ul>
+  <div class="callout success"><b>الخلاصة:</b> NAT يترجم عناوين الشبكة، بينما PAT يضيف استخدام أرقام المنافذ لتمييز اتصالات متعددة، ما يسمح غالبًا لأجهزة كثيرة بمشاركة عنوان IPv4 عام واحد.</div>
+  <h3>11. أسئلة مراجعة</h3>
+  <div class="quiz"><ol><li>ما المقصود بـ NAT؟</li><li>لماذا تستخدم الشبكات عناوين IPv4 الخاصة؟</li><li>ما الفرق بين Static NAT وDynamic NAT؟</li><li>ما الذي يضيفه PAT إلى عملية الترجمة؟</li><li>كيف يمكن لعدة أجهزة مشاركة عنوان عام واحد؟</li><li>ما دور جدول الترجمة في إعادة الردود إلى الأجهزة الداخلية؟</li></ol></div>
+ </div>
+</section>
+
+<section class="intro" id="review">
+ <h2>مراجعة تربط المحاضرتين</h2>
+ <p>المحاضرة 13 تشرح كيف يتواصل المتصفح مع خادم الويب وكيف نحمي الاتصال باستخدام TLS. المحاضرة 14 تشرح كيف يمكن لأجهزة الشبكة المحلية استخدام ترجمة العناوين عند التواصل مع الشبكات الخارجية.</p>
+ <table><thead><tr><th>المفهوم</th><th>السؤال الذي يجيب عنه</th></tr></thead><tbody>
+  <tr><td>HTTP</td><td>كيف يطلب المتصفح موردًا من خادم الويب؟</td></tr>
+  <tr><td>HTTPS / TLS</td><td>كيف نحمي البيانات أثناء انتقالها بين المتصفح والخادم؟</td></tr>
+  <tr><td>Digital Certificate</td><td>كيف يتحقق المتصفح من هوية الخادم؟</td></tr>
+  <tr><td>NAT</td><td>كيف تُترجم عناوين IP عند عبور حدود الشبكة؟</td></tr>
+  <tr><td>PAT</td><td>كيف تشارك اتصالات أجهزة متعددة عنوانًا عامًا باستخدام المنافذ؟</td></tr>
+ </tbody></table>
+ <h3>مصطلحات أساسية</h3>
+ <p><span class="pill">HTTP</span><span class="pill">HTTPS</span><span class="pill">TLS</span><span class="pill">Handshake</span><span class="pill">Certificate</span><span class="pill">CA</span><span class="pill">NAT</span><span class="pill">PAT</span><span class="pill">Private IP</span><span class="pill">Public IP</span><span class="pill">Port</span></p>
+ <h3>معايير فهم الطالب للمحاضرتين</h3>
+ <ul><li>يشرح دورة الطلب والاستجابة في HTTP.</li><li>يوضح لماذا نستخدم HTTPS وTLS.</li><li>يفسر دور الشهادة الرقمية في التحقق من هوية الموقع.</li><li>يميز بين NAT وPAT ويشرح دور المنافذ في PAT.</li><li>يتتبع بصورة مبسطة مسار اتصال جهاز داخلي إلى الإنترنت.</li></ul>
+ <div class="callout"><b>ملاحظة للمدرس وولي الأمر:</b> هذا الملف مادة شرح ومراجعة للمحاضرتين 13 و14، وليس اختبارًا نهائيًا أو دليل إعدادات لأجهزة فعلية. يمكن تنفيذ النشاط العملي في محاكي تعليمي وتحت إشراف المدرس.</div>
+</section>
+</main>
+<footer class="footer"><b>Sunshine T Academy</b><br>بنحوّل الحلم لكود<br><small>Networking Track · Lectures 13 & 14</small></footer>
+</body>
+</html>
